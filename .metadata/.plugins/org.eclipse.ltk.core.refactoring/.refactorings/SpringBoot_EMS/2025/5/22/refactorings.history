@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename compilation unit &apos;com.jsp.springboot.ems.exception.EmployeeNotFoundByException.java&apos; to &apos;EmployeeNotFoundByIdException.java&apos;&#x0D;&#x0A;- Original project: &apos;SpringBoot_EMS&apos;&#x0D;&#x0A;- Original element: &apos;com.jsp.springboot.ems.exception.EmployeeNotFoundByException.java&apos;&#x0D;&#x0A;- Renamed element: &apos;com.jsp.springboot.ems.exception.EmployeeNotFoundByIdException.java&apos;" description="Rename compilation unit &apos;EmployeeNotFoundByException.java&apos;" flags="2" id="org.eclipse.jdt.ui.rename.compilationunit" input="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.jsp.springboot.ems.exception{EmployeeNotFoundByException.java" name="EmployeeNotFoundByIdException.java" references="false" stamp="1748247071743" version="1.0"/>
+</session>
