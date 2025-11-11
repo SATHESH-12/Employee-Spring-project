@@ -14,6 +14,21 @@ public class Employee {
 	private String email;
 	private String des;
 	private int salary;
+	
+	public Employee(int id, String title, String email, String des, int salary) {
+		super();
+		this.id = id;
+		this.title = title;
+		this.email = email;
+		this.des = des;
+		this.salary = salary;
+	}
+	
+	public Employee() {
+		super();
+		// TODO Auto-generated constructor stub
+	}
+
 	public int getId() {
 		return id;
 	}
